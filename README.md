@@ -1,5 +1,5 @@
 # 202612_AZFP_data
-This repository contains the data and metadata corresponding to the paper:
+This repository contains the metadata corresponding to the paper, .rds and .csv files are available on demand.
 
 Influence of moonlight on acoustic backscatter patterns on the forereef of an oceanic island
 
@@ -11,5 +11,3 @@ Niamh Smith¹*, Alice Della Penna² ³, Alisha Gill¹, Stephen E. Swearer⁴, St
 ⁵ Department of Marine Science,University of Otago, PO Box 56, Dunedin 9054, New Zealand
 
 Corresponding author: Niamh Smith, niamh.smith@vuw.ac.nz
-
-.rds and .csv files are available on demand.
