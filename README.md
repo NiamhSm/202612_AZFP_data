@@ -12,4 +12,4 @@ Niamh Smith¹*, Alice Della Penna² ³, Alisha Gill¹, Stephen E. Swearer⁴, St
 
 Corresponding author: Niamh Smith, niamh.smith@vuw.ac.nz
 
-.rds file is available on demand.
+.rds and .csv files are available on demand.
